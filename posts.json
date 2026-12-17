@@ -1,5 +1,21 @@
 [
   {
+    "title": "Rehearsal 5: Live Cron Publish Test",
+    "seoTitle": "Scheduled Publishing Pipeline: How TFR Ships an Article",
+    "slug": "2026-12-17-scheduled-publishing-pipeline-rehearsal",
+    "date": "2026-12-17",
+    "category": "Technology",
+    "subcategory": "",
+    "readTime": "4 min read",
+    "excerpt": "A look inside the scheduled publishing pipeline behind TFR: two human approvals, signed receipts, an SEO gate and a 30-minute check that ships the article.",
+    "thumbnail": "",
+    "image": "",
+    "url": "/_posts/2026-12-17-scheduled-publishing-pipeline-rehearsal.html",
+    "feature": false,
+    "file": "2026-12-17-scheduled-publishing-pipeline-rehearsal.html",
+    "tags": []
+  },
+  {
     "title": "Rehearsal 4: SEO Score Check (strong draft)",
     "seoTitle": "Home Lab Backups: A Practical Guide That Actually Works",
     "slug": "2026-11-26-home-lab-backups-practical-guide",
