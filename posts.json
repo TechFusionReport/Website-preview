@@ -13,7 +13,10 @@
     "url": "/_posts/2026-12-31-automated-publishing-pipeline-headline-rehearsal.html",
     "feature": false,
     "file": "2026-12-31-automated-publishing-pipeline-headline-rehearsal.html",
-    "tags": []
+    "tags": [
+      "automated publishing pipeline"
+    ],
+    "description": "A preview rehearsal of the automated publishing pipeline behind TechFusion Report, checking that the SEO title becomes the published page headline."
   },
   {
     "title": "Rehearsal 5: Live Cron Publish Test",
