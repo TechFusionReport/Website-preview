@@ -1,5 +1,21 @@
 [
   {
+    "title": "Automated Publishing Pipeline: Testing the Headline Fix",
+    "seoTitle": "Automated Publishing Pipeline: Testing the Headline Fix",
+    "slug": "2026-12-31-automated-publishing-pipeline-headline-rehearsal",
+    "date": "2026-12-31",
+    "category": "Technology",
+    "subcategory": "",
+    "readTime": "4 min read",
+    "excerpt": "A preview rehearsal of the automated publishing pipeline behind TechFusion Report, checking that the SEO title becomes the published page headline.",
+    "thumbnail": "",
+    "image": "",
+    "url": "/_posts/2026-12-31-automated-publishing-pipeline-headline-rehearsal.html",
+    "feature": false,
+    "file": "2026-12-31-automated-publishing-pipeline-headline-rehearsal.html",
+    "tags": []
+  },
+  {
     "title": "Rehearsal 5: Live Cron Publish Test",
     "seoTitle": "Scheduled Publishing Pipeline: How TFR Ships an Article",
     "slug": "2026-12-17-scheduled-publishing-pipeline-rehearsal",
